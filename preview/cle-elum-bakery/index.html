@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cle Elum Bakery · Since 1906 · Cle Elum, WA</title>
+<style>
+  :root{
+    --green:#0f5a3c; --green-dark:#0a3f2a; --brick:#9c3b2a; --brick-light:#c4553f;
+    --cream:#fbf5ea; --paper:#fffdf8; --ink:#2a2421; --muted:#6c615a; --line:#e8dccb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+  .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .bar{background:var(--green-dark);color:#f3e9d6;font-size:13px;letter-spacing:.04em;text-align:center;padding:8px 12px}
+  nav{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-weight:700;font-size:19px;color:var(--green);text-decoration:none;letter-spacing:.01em}
+  .brand small{display:block;font-size:11px;font-weight:400;color:var(--brick);letter-spacing:.18em;text-transform:uppercase;margin-top:-2px}
+  .navlinks{display:none;gap:26px;font-size:15px}
+  .navlinks a{text-decoration:none;color:var(--muted)}
+  .navlinks a:hover{color:var(--green)}
+  .callmini{background:var(--brick);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px}
+
+  /* hero */
+  .hero{background:
+      linear-gradient(180deg,rgba(10,63,42,.0),rgba(10,63,42,.0)),
+      repeating-linear-gradient(0deg,#8f3626 0 22px,#7d2e20 22px 24px),
+      var(--brick);
+    position:relative;color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(0,0,0,.18) 46px 48px);
+    background-size:96px 24px;opacity:.55}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,6,.35),rgba(20,10,6,.65))}
+  .hero .wrap{position:relative;z-index:1;padding-top:44px;padding-bottom:52px}
+  .sign{display:inline-block;background:var(--green);border:3px solid #d8c08a;border-radius:6px;padding:16px 22px 14px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .sign .est{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#e8d6a6}
+  .sign h1{font-size:40px;line-height:1.05;font-weight:700;color:#fff8e6;letter-spacing:.01em}
+  .hero p.lead{margin-top:22px;font-size:20px;max-width:560px;color:#fff6ea}
+  .hero .ctas{margin-top:26px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;border-radius:14px;padding:17px 22px;font-size:18px}
+  .btn-call{background:#fff8e6;color:var(--green-dark);box-shadow:0 8px 22px rgba(0,0,0,.3)}
+  .btn-ghost{border:2px solid rgba(255,248,230,.8);color:#fff8e6}
+  .btn svg{width:22px;height:22px}
+
+  /* sections */
+  section{padding:56px 0}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brick);font-weight:700}
+  h2{font-size:30px;line-height:1.2;color:var(--green-dark);margin:6px 0 14px}
+  .muted{color:var(--muted)}
+
+  .story{background:var(--paper)}
+  .story-grid{display:grid;gap:28px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+  .fact{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center}
+  .fact b{display:block;font-size:24px;color:var(--brick)}
+  .fact span{font-size:12px;color:var(--muted)}
+  .oven{background:var(--green);color:#f6ecd6;border-radius:18px;padding:26px;position:relative;overflow:hidden}
+  .oven h3{font-size:22px;color:#fff8e6;margin-bottom:8px}
+  .oven .flame{position:absolute;right:-20px;bottom:-30px;width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle at 50% 60%,#ffcf6b 0,#f08a3a 35%,rgba(240,138,58,0) 70%);opacity:.55}
+
+  /* menu */
+  .menu-note{display:inline-block;background:#fff3cf;border:1px dashed #d9b14a;color:#7a5a00;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  .menu-grid{display:grid;gap:16px}
+  .menu-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .menu-card h3{font-size:19px;color:var(--brick);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+  .menu-card h3 i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--green)}
+  .menu-card ul{list-style:none}
+  .menu-card li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font-size:16px}
+  .menu-card li:last-child{border-bottom:0}
+  .menu-card li em{font-style:normal;color:var(--muted);font-size:14px;white-space:nowrap}
+
+  /* reviews */
+  .reviews{background:var(--paper)}
+  .rev-grid{display:grid;gap:16px;margin-top:8px}
+  .rev{background:var(--cream);border-left:4px solid var(--brick);border-radius:12px;padding:18px 20px}
+  .rev p{font-size:17px}
+  .rev .who{margin-top:10px;font-size:14px;color:var(--muted)}
+  .stars{color:#c98a12;letter-spacing:2px;font-size:15px}
+
+  /* visit */
+  .visit-grid{display:grid;gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .hours{width:100%;border-collapse:collapse;font-size:16px}
+  .hours td{padding:7px 0;border-bottom:1px dotted var(--line)}
+  .hours td:last-child{text-align:right;white-space:nowrap;padding-left:10px}
+  .hours tr.closed td{color:var(--muted)}
+  .find{display:flex;gap:14px;align-items:flex-start}
+  .pin{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+  .pin svg{width:22px;height:22px;fill:#fff8e6}
+  .mapbox{margin-top:16px;height:150px;border-radius:12px;border:1px solid var(--line);
+    background:
+      linear-gradient(90deg,transparent 48%,#e4d6bf 48% 52%,transparent 52%),
+      linear-gradient(0deg,transparent 46%,#efe3cf 46% 54%,transparent 54%),
+      linear-gradient(135deg,#f6efe2,#efe6d4);
+    position:relative}
+  .mapbox span{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);background:var(--brick);color:#fff;font-size:12px;padding:5px 10px;border-radius:8px;white-space:nowrap}
+  .mapbox span::after{content:"";position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--brick);border-bottom:0}
+
+  .cta-band{background:var(--green-dark);color:#f6ecd6;text-align:center}
+  .cta-band h2{color:#fff8e6}
+  .cta-band .btn{max-width:420px;margin:20px auto 0}
+
+  footer{background:#1d1714;color:#bfb2a3;font-size:14px;padding:30px 0 22px}
+  footer .row{display:flex;flex-direction:column;gap:6px}
+  footer a{color:#e8d6a6}
+  .credit{margin-top:22px;padding-top:14px;border-top:1px solid #3a302a;font-size:11.5px;color:#8a7d70;text-align:center}
+
+  .sticky-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:10;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--brick);color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+  .sticky-call svg{width:20px;height:20px}
+  body{padding-bottom:84px}
+
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    .sticky-call{display:none}
+    .navlinks{display:flex}
+    .sign h1{font-size:60px}
+    .hero .wrap{padding-top:80px;padding-bottom:90px}
+    .hero .ctas{flex-direction:row;max-width:none}
+    .hero .ctas .btn{padding:16px 26px}
+    .story-grid{grid-template-columns:1.3fr 1fr;align-items:center}
+    .menu-grid{grid-template-columns:repeat(3,1fr)}
+    .rev-grid{grid-template-columns:repeat(3,1fr)}
+    .visit-grid{grid-template-columns:1fr 1fr}
+    footer .row{flex-direction:row;justify-content:space-between}
+    h2{font-size:36px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar sans">Baking in downtown Cle Elum since 1906</div>
+
+<nav class="sans">
+  <div class="wrap">
+    <a class="brand" href="#top">Cle Elum Bakery<small>Est. 1906</small></a>
+    <div class="navlinks">
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <a class="callmini" href="tel:+15096742233">Call</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="sign">
+      <div class="est sans">Est. 1906</div>
+      <h1>Cle Elum Bakery</h1>
+    </div>
+    <p class="lead">French bread from a brick oven that hasn't cooled in over a century, plus donuts, pastries and espresso on First Street.</p>
+    <div class="ctas sans">
+      <a class="btn btn-call" href="tel:+15096742233">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        Call (509) 674-2233
+      </a>
+      <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
+    </div>
+  </div>
+</header>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div>
+      <div class="kicker sans">Our story</div>
+      <h2>A family bakery for more than 75 years</h2>
+      <p>The Cle Elum Bakery has been baking on First Street since 1906. The Osmonovich family bought it in 1947 and still runs it today, with Ivan and Claudia leading a family crew that starts work in the middle of the night so the cases are full by morning.</p>
+      <p style="margin-top:12px" class="muted">Stop in on the way over Snoqualmie Pass, or make it your Saturday-morning ritual. There's always coffee on.</p>
+      <div class="facts sans">
+        <div class="fact"><b>1906</b><span>Year we opened</span></div>
+        <div class="fact"><b>1947</b><span>Osmonovich family</span></div>
+        <div class="fact"><b>100+</b><span>Years the oven's been hot</span></div>
+      </div>
+    </div>
+    <div class="oven">
+      <div class="flame"></div>
+      <div class="kicker sans" style="color:#e8d6a6">The brick oven</div>
+      <h3>It has never cooled down</h3>
+      <p>Our French bread still comes out of the original brick oven, kept burning for well over a hundred years. Same oven, same family, same early mornings.</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="kicker sans">What's in the case</div>
+    <h2>Fresh every morning</h2>
+    <div class="menu-note sans">Sample menu, to be replaced with yours</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3><i></i>Donuts &amp; Sweet Rolls</h3>
+        <ul>
+          <li>Maple bar <em>Ask in store</em></li>
+          <li>Bacon maple bar <em>Ask in store</em></li>
+          <li>Maple crunch donut <em>Ask in store</em></li>
+          <li>Bear claw <em>Ask in store</em></li>
+          <li>Cinnamon sticky roll <em>Ask in store</em></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3><i></i>Breads</h3>
+        <ul>
+          <li>Brick-oven French bread <em>Ask in store</em></li>
+          <li>Hamburger &amp; hot dog buns <em>Ask in store</em></li>
+          <li>Quiche <em>Ask in store</em></li>
+          <li>Breakfast burritos <em>Ask in store</em></li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3><i></i>Cookies, Pies &amp; Coffee</h3>
+        <ul>
+          <li>Torchetti cookies <em>Ask in store</em></li>
+          <li>Turnovers <em>Ask in store</em></li>
+          <li>Caramel nut ring <em>Ask in store</em></li>
+          <li>Pie <em>Ask in store</em></li>
+          <li>Espresso &amp; lattes <em>Ask in store</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="kicker sans">What people say</div>
+    <h2>Worth the stop off I-90</h2>
+    <div class="rev-grid">
+      <div class="rev">
+                <p>"Even the hamburger and hot dog buns here are next level but really we all come for the donuts."</p>
+        <div class="who sans">Katie, via Yelp</div>
+      </div>
+      <div class="rev">
+                <p>"Cle Elum is the sweetest 100+ yo bakery on 90. Doughnuts and sandwiches are delicious."</p>
+        <div class="who sans">Jodi, via Yelp</div>
+      </div>
+      <div class="rev">
+                <p>"I absolutely love this place. Always stop by if I'm biking through Cle Elum."</p>
+        <div class="who sans">David, via Yelp</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="kicker sans">Visit us</div>
+    <h2>Come hungry</h2>
+    <div class="visit-grid">
+      <div class="card sans">
+        <h3 style="font-family:Georgia,serif;color:var(--green-dark);margin-bottom:10px">Hours</h3>
+        <table class="hours">
+          <tr><td>Thursday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr><td>Friday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr><td>Saturday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr><td>Sunday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr class="closed"><td>Monday – Wednesday</td><td>Closed</td></tr>
+        </table>
+        <p class="muted" style="font-size:13px;margin-top:10px">Hours can change with the seasons, and favorites can sell out early. Call to confirm.</p>
+      </div>
+      <div class="card sans">
+        <div class="find">
+          <div class="pin"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
+          <div>
+            <h3 style="font-family:Georgia,serif;color:var(--green-dark)">Find us</h3>
+            <p>501 E 1st St, Cle Elum, WA 98922</p>
+            <p class="muted" style="font-size:14px">Downtown Cle Elum, across the street from Owens Meats.</p>
+          </div>
+        </div>
+        <div class="mapbox"><span>Cle Elum Bakery · Cle Elum, WA</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Questions before you drive over?</h2>
+    <p>Give us a call. We're happy to help.</p>
+    <a class="btn btn-call sans" href="tel:+15096742233">Call (509) 674-2233</a>
+  </div>
+</section>
+
+<footer class="sans">
+  <div class="wrap">
+    <div class="row">
+      <div><strong style="color:#f3e9d6">Cle Elum Bakery</strong> · 501 E 1st St, Cle Elum, WA 98922</div>
+      <div><a href="tel:+15096742233">(509) 674-2233</a> · <a href="mailto:cleelumbakery@gmail.com">cleelumbakery@gmail.com</a></div>
+    </div>
+    <div class="credit">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div>
+  </div>
+</footer>
+
+<a class="sticky-call sans" href="tel:+15096742233">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+  Tap to call the bakery
+</a>
+
+</body>
+</html>
