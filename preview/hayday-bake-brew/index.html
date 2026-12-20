@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Hayday Bake &amp; Brew | Ellensburg, WA</title>
+<meta name="description" content="A bakery in downtown Ellensburg serving fresh-baked treats with espresso, wine, beer and cider.">
+<style>
+:root{--p:#4a8c99;--d:#1e3e45;--a:#e8b04b;--bg:#f7f1e7;--ink:#22302f;--on:#1e2a2c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--d);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-weight:800;letter-spacing:.3px;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.75;letter-spacing:1.5px;text-transform:uppercase}
+.callmini{background:var(--a);color:var(--on);text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;font-size:15px;white-space:nowrap}
+.hero{background:radial-gradient(120% 90% at 85% 0%,var(--p) 0%,var(--d) 70%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:var(--a);opacity:.18}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,9vw,64px);line-height:1.04;font-weight:900;letter-spacing:-1px;margin-bottom:14px}
+.hero p.lead{font-size:clamp(18px,4.6vw,22px);opacity:.93;max-width:620px;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:16px;padding:18px 26px;font-size:19px}
+.btn.call{background:var(--a);color:var(--on);box-shadow:0 10px 24px rgba(0,0,0,.25);flex:1 1 260px;max-width:420px}
+.btn.ghost{border:2px solid rgba(255,255,255,.55);color:#fff;flex:0 1 auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px}
+section{padding:56px 0}
+h2{font-size:clamp(28px,6vw,38px);line-height:1.15;color:var(--d);margin-bottom:10px;letter-spacing:-.5px}
+.sub{color:#5d5d5d;margin-bottom:28px;max-width:640px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.feat{background:#fff;border-radius:18px;padding:22px;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+.feat .ico{width:46px;height:46px;border-radius:12px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:12px;border:2px solid var(--p)}
+.feat h3{font-size:19px;margin-bottom:6px;color:var(--d)}
+.menu{background:#fff}
+.tag{display:inline-block;background:var(--a);color:var(--on);font-weight:700;font-size:13px;padding:5px 12px;border-radius:8px;margin-bottom:14px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.mi{border:1px solid #ececec;border-left:5px solid var(--p);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.mi h4{font-size:18px;color:var(--d);margin-bottom:2px}
+.mi p{font-size:15px;color:#555}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.rev{background:#fff;border-radius:18px;padding:22px;box-shadow:0 2px 14px rgba(0,0,0,.06);display:flex;flex-direction:column;gap:10px}
+.stars{color:#f2b01e;letter-spacing:2px}
+.rev blockquote{font-size:18px;font-weight:600;color:var(--d)}
+.rev figcaption{font-size:14px;color:#777}
+.visit{background:var(--d);color:#fff}
+.visit h2{color:#fff}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px}
+.card h3{margin-bottom:10px;font-size:20px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hours li:last-child{border:0}
+.note{font-size:14px;opacity:.75;margin-top:10px}
+.map{border-radius:14px;height:150px;margin:6px 0 14px;background:
+ linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/28px 28px,
+ linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/28px 28px,
+ linear-gradient(135deg,var(--p),var(--d));position:relative}
+.map:before{content:"";position:absolute;left:0;right:0;top:58%;height:12px;background:rgba(255,255,255,.22)}
+.map:after{content:"📍";position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font-size:38px}
+.cta{text-align:center}
+.cta .btn.call{margin:18px auto 0;display:flex}
+footer{background:#111;color:#bbb;text-align:center;padding:26px 20px 90px;font-size:13px}
+footer p+p{margin-top:6px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex}
+.sticky a{flex:1;text-align:center;background:var(--a);color:var(--on);font-weight:800;text-decoration:none;padding:16px;border-radius:14px;font-size:18px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(max-width:440px){.callmini .cm{display:none}.callmini{padding:9px 12px;font-size:14px}.brand{font-size:16px}}
+@media(min-width:900px){.sticky{display:none}footer{padding-bottom:26px}.hero{padding:90px 0 100px}section{padding:76px 0}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="brand">Hayday Bake &amp; Brew<small>Ellensburg, WA</small></div><a class="callmini" href="tel:+15092011088">📞 <span class="cm">Call </span>(509) 201-1088</a></div></header>
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Downtown Ellensburg bakery</span>
+<h1>Hayday Bake &amp; Brew</h1>
+<p class="lead">A bakery in downtown Ellensburg serving fresh-baked treats with espresso, wine, beer and cider.</p>
+<div class="btns"><a class="btn call" href="tel:+15092011088">📞 Tap to call (509) 201-1088</a><a class="btn ghost" href="#visit">Find us</a></div>
+<div class="chips"><span class="chip">Gluten-free options</span><span class="chip">Espresso</span><span class="chip">Wine, beer &amp; cider</span><span class="chip">Outdoor seating</span></div>
+</div></section>
+<section><div class="wrap"><h2>Baked fresh on 3rd Ave</h2><p class="sub">Stop in at 215 W 3rd Ave for something from the bakery case and a drink to go with it, from your morning latte to an afternoon cider.</p><div class="grid3"><div class="feat"><div class="ico">🥧</div><h3>From the bakery</h3><p>Savory pies, quiche, cinnamon rolls, macarons, cookies and pies by the slice.</p></div><div class="feat"><div class="ico">🌾</div><h3>Gluten-free friendly</h3><p>Guests often mention the gluten-free options, plus choices for vegetarian and vegan diets.</p></div><div class="feat"><div class="ico">☕</div><h3>Bake &amp; brew</h3><p>Espresso drinks all day, with wine, beer and cider when you want to linger.</p></div></div></div></section>
+<section class="menu"><div class="wrap"><span class="tag">Sample menu, to be replaced with yours</span><h2>From the case</h2><p class="sub">A few items guests have mentioned. Your real menu goes here.</p><div class="mgrid"><div class="mi"><h4>Spinach &amp; cheese quiche</h4><p>Light, flaky pastry</p></div><div class="mi"><h4>Savory pies</h4><p>Chicken, beef, shepherd&#x27;s pie or vegan veggie</p></div><div class="mi"><h4>Lentil soup</h4><p>Hearty, by the cup or bowl</p></div><div class="mi"><h4>Pumpkin cinnamon rolls</h4><p>With cream cheese frosting</p></div><div class="mi"><h4>Macarons &amp; coconut macaroons</h4><p>Gluten-free sweets</p></div><div class="mi"><h4>Pie by the slice</h4><p>Apple or cherry</p></div><div class="mi"><h4>Espresso drinks</h4><p>Lattes, mochas, Americanos</p></div><div class="mi"><h4>Wine, beer &amp; cider</h4><p>Local pours</p></div></div></div></section>
+<section><div class="wrap"><h2>What people are saying</h2><p class="sub">Real reviews from guests on Facebook and other public listings.</p><div class="revs"><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“I just had the best spinach and cheese quiche I&#x27;ve ever had! The pastry is light and flakey.”</blockquote><figcaption>— Lisa, Facebook</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Great food and lots of gluten free options.”</blockquote><figcaption>— Reid, public review</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Great gluten free options!”</blockquote><figcaption>— Christina, public review</figcaption></figure></div></div></section>
+<section class="visit" id="visit"><div class="wrap"><h2>Find us</h2><p class="sub" style="color:rgba(255,255,255,.8)">Right in the middle of historic downtown Ellensburg, a short walk from Main Street.</p>
+<div class="vgrid"><div class="card"><h3>📍 Downtown Ellensburg</h3><div class="map" aria-hidden="true"></div><p>215 W 3rd Ave, Ellensburg, WA 98926</p></div>
+<div class="card"><h3>🕒 Hours</h3><ul class="hours"><li><span>Monday – Sunday</span><span>8:00 am – 6:00 pm</span></li></ul><p class="note">Hours as listed on Facebook. Please call to confirm.</p></div></div>
+<div class="cta"><a class="btn call" href="tel:+15092011088">📞 Call (509) 201-1088</a></div></div></section>
+<footer><p>© Hayday Bake &amp; Brew · Ellensburg, Washington</p><p>Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</p></footer>
+<div class="sticky"><a href="tel:+15092011088">📞 Call Hayday</a></div>
+</body></html>
