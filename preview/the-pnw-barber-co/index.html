@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The PNW Barber Co. · Selah, WA</title>
+<style>
+:root{--bg:#f3f4ee;--ink:#1b1f17;--a:#7b8f2a;--b:#1b1f17;--card:#ffffff;--muted:#5c6152;--onA:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{font-weight:800;letter-spacing:.3px;font-size:1.05rem}
+.brand small{display:block;font-weight:500;opacity:.7;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase}
+.callsm{background:var(--a);color:var(--onA);text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;font-size:.9rem}
+.hero{background:linear-gradient(150deg,#2b3320 0%,#1b1f17 70%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(135deg,#c9302c 0 14px,#fff 14px 28px,#1f4e9c 28px 42px,#fff 42px 56px)}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:999px;font-size:.8rem;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1.02;margin:16px 0 12px;letter-spacing:-.5px}
+.lead{font-size:1.15rem;max-width:620px;opacity:.93;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:16px 24px;border-radius:14px;font-size:1.08rem}
+.btn.primary{background:var(--a);color:var(--onA);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts span{background:rgba(0,0,0,.22);padding:7px 12px;border-radius:10px;font-size:.92rem}
+main{padding:36px 0 20px}
+.grid{display:grid;gap:20px}
+@media(min-width:800px){.grid.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border-radius:20px;padding:26px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.06);margin-bottom:20px}
+h2{margin:0 0 14px;font-size:1.5rem;position:relative;padding-left:16px}
+h2:before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:6px;border-radius:4px;background:var(--b)}
+ul.svc{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+ul.svc li{display:flex;gap:12px}
+.dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--a);margin-top:7px}
+ul.svc p{margin:2px 0 0;color:var(--muted)}
+.tag{display:inline-block;background:var(--b);color:#fff;font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px;margin:0 0 12px;letter-spacing:.3px}
+ul.menu{list-style:none;margin:0;padding:0}
+ul.menu li{display:flex;flex-direction:column;padding:12px 0;border-bottom:1px dashed rgba(0,0,0,.15)}
+ul.menu li:last-child{border-bottom:0}ul.menu span{color:var(--muted);font-size:.95rem}
+.revs{display:grid;gap:16px}@media(min-width:800px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{margin:0;background:var(--bg);border-radius:16px;padding:18px;border-top:5px solid var(--a)}
+.stars{color:#7b8f2a;letter-spacing:2px}
+blockquote{margin:8px 0;font-size:1.02rem}figcaption{color:var(--muted);font-size:.9rem}
+table{width:100%;border-collapse:collapse}td{padding:9px 0;border-bottom:1px solid rgba(0,0,0,.08)}td:last-child{text-align:right;font-weight:600}
+.small{color:var(--muted);font-size:.88rem;margin:10px 0 0}
+.find{display:flex;gap:16px;align-items:flex-start}
+.pin{flex:none;width:46px;height:46px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--a);position:relative;margin:6px}
+.pin:after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--card)}
+.map{margin-top:14px;height:130px;border-radius:14px;background:
+linear-gradient(90deg,transparent 48%,rgba(0,0,0,.09) 48% 52%,transparent 52%),
+linear-gradient(0deg,transparent 46%,rgba(0,0,0,.09) 46% 50%,transparent 50%),
+linear-gradient(35deg,transparent 60%,rgba(0,0,0,.06) 60% 63%,transparent 63%),var(--bg);
+display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--ink)}
+.cta{background:var(--ink);color:#fff;text-align:center;border-radius:22px;padding:34px 22px;margin:10px 0 30px}
+.cta h2{padding:0}.cta h2:before{display:none}.cta p{opacity:.85;margin:0 0 18px}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:10px 20px 90px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9}
+.sticky a{display:block;text-align:center;background:var(--a);color:var(--onA);font-weight:800;padding:16px;border-radius:16px;text-decoration:none;font-size:1.1rem;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+@media(min-width:800px){.sticky{display:none}footer{padding-bottom:30px}}
+</style></head>
+<body>
+<header class="top"><div class="wrap"><div class="brand">The PNW Barber Co.<small>Barbershop · Downtown Selah</small></div><a class="callsm" href="tel:+15096982444">Call</a></div></header>
+<section class="hero"><div class="wrap">
+<span class="eyebrow">105 W Naches Ave · Selah</span>
+<h1>The PNW Barber Co.</h1>
+<p class="lead">Quality haircuts in downtown Selah. Classic cuts, fades, beard work and kids&#x27; cuts from barbers who take pride in the details.</p>
+<div class="btns"><a class="btn primary" href="tel:+15096982444">📞 Call (509) 698-2444</a><a class="btn ghost" href="#find">Find us</a></div>
+<div class="facts"><span>Haircuts</span><span>Beards &amp; straight razor</span><span>Kids welcome</span><span>Book on Booksy</span></div>
+</div></section>
+<main><div class="wrap">
+<div class="grid two">
+<section class="card"><h2>Services</h2><ul class="svc"><li><span class="dot"></span><div><b>Haircuts</b><p>Traditional cuts, fades and tapers.</p></div></li><li><span class="dot"></span><div><b>Haircut + beard</b><p>Clean up the beard while you&#x27;re in the chair.</p></div></li><li><span class="dot"></span><div><b>Straight razor shaves</b><p>Mentioned by customers in reviews.</p></div></li><li><span class="dot"></span><div><b>Kids&#x27; cuts</b><p>Good with children, parents say.</p></div></li></ul></section>
+<section class="card" id="hours"><h2>Hours</h2><table><tr><td>Hours</td><td>Call or check Booksy for openings</td></tr></table><p class=small>Walk in, call, or book online with your favorite barber.</p></section>
+</div>
+
+<section class="card"><h2>What people say</h2><div class="revs"><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Luis and his team do an amazing job! Beautiful barbershop!”</blockquote><figcaption>— Jaime, Facebook</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Took my 6 year old here for a haircut and they did an amazing job.”</blockquote><figcaption>— Sarah, Facebook</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Top notch barber. Always providing the best service and always impressed with the results.”</blockquote><figcaption>— Fabio, Facebook</figcaption></figure></div><p class="small">Real reviews from Facebook (100% recommend).</p></section>
+<section class="card" id="find"><h2>Find us</h2><div class="find"><div class="pin"></div><div><b>105 W Naches Ave, Selah, WA 98942</b><p class="small" style="margin-top:4px">Serving Selah, Yakima and Union Gap</p></div></div><div class="map">📍 Selah, WA</div></section>
+<section class="cta"><h2>Ready for a fresh cut?</h2><p>Call the shop to get in the chair.</p><a class="btn primary" href="tel:+15096982444">📞 (509) 698-2444</a></section>
+</div></main>
+<footer>Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</footer>
+<div class="sticky"><a href="tel:+15096982444">📞 Tap to call The PNW Barber Co.</a></div>
+</body></html>
