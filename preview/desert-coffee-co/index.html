@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Desert Coffee Co · Moses Lake, WA</title>
+<style>
+:root{--dark:#3a281d;--accent:#c06a3c;--accent2:#f0c9a6;--bg:#f8f1e8;--card:#fffaf4;--ink:#2f2118;--muted:#7a6352;--line:#ead9c6;--onacc:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.hero{background:linear-gradient(180deg,#4a3324 0%,#3a281d 60%,#2a1c14 100%);color:#fff;padding:26px 22px 60px;text-align:center;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1040px;margin:0 auto 38px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.9;gap:10px}
+.badge{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 12px;white-space:nowrap}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,10.5vw,84px);line-height:1.02;letter-spacing:-.01em;font-weight:800}
+h1 small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:clamp(13px,3.4vw,16px);letter-spacing:.3em;text-transform:uppercase;color:var(--accent2);margin-bottom:14px;font-weight:700}
+.tag{max-width:580px;margin:18px auto 28px;font-size:clamp(17px,4.4vw,21px);opacity:.92}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:14px;font-weight:800;font-size:18px;text-decoration:none;min-width:230px}
+.btn.call{background:var(--accent);color:var(--onacc);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:26px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:14px}
+main{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:54px 0 8px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,7vw,40px);line-height:1.1;color:var(--dark);margin-bottom:10px}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:6px;filter:brightness(.85)}
+.lead{color:var(--muted);font-size:17px;max-width:660px}
+.grid{display:grid;gap:16px;margin-top:24px}
+@media(min-width:760px){.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:20px;color:var(--dark);margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--dark);color:var(--accent2);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px}
+.menu{background:var(--dark);color:#fff;border-radius:22px;padding:28px 24px;margin-top:24px}
+.menu .note{display:inline-block;background:var(--accent);color:var(--onacc);font-weight:800;font-size:13px;border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.menu ul{list-style:none;display:grid}
+@media(min-width:760px){.menu ul{grid-template-columns:1fr 1fr;column-gap:40px}}
+.menu li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.menu li b{font-size:17px}.menu li i{opacity:.75;font-size:14px;font-style:normal;text-align:right}
+blockquote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:16px;padding:20px 22px;font-size:18px;color:var(--ink)}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:var(--muted);font-weight:600}
+.stars{color:var(--accent);letter-spacing:2px;font-size:15px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:17px;margin-top:6px}
+td{padding:11px 2px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+.map{height:150px;border-radius:14px;margin-bottom:16px;position:relative;background:linear-gradient(0deg,transparent 46%,var(--line) 46%,var(--line) 54%,transparent 54%),linear-gradient(90deg,transparent 30%,var(--line) 30%,var(--line) 34%,transparent 34%,transparent 68%,var(--line) 68%,var(--line) 72%,transparent 72%),var(--bg)}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);background:var(--accent);color:var(--onacc);font-weight:800;padding:6px 12px;border-radius:10px 10px 10px 2px;font-size:14px;box-shadow:0 4px 10px rgba(0,0,0,.18);white-space:nowrap}
+.cta{margin:56px 0 30px;background:var(--dark);color:#fff;border-radius:22px;padding:34px 24px;text-align:center}
+.cta h2{color:#fff}.cta p{opacity:.85;margin:6px 0 22px}
+footer{text-align:center;padding:24px 20px 34px;color:var(--muted);font-size:14px}
+footer .credit{font-size:12px;margin-top:12px;opacity:.8}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:5}
+.sticky a{display:block;text-align:center;background:var(--accent);color:var(--onacc);font-weight:800;padding:15px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:17px}
+@media(max-width:640px){.sticky{display:block}footer{padding-bottom:92px}.top .hide{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="top"><span>Moses Lake, WA</span><span class="badge">Open 7 days</span></div>
+  <h1><small>Moses Lake coffee stand</small>Desert Coffee Co</h1>
+  <p class="tag">Great coffee, fast service and friendly baristas on Patton Blvd. Open early every day.</p>
+  <div class="btns"><a class="btn call" href="mailto:desertcoffeeco24@gmail.com">&#9993; Email us</a><a class="btn ghost" href="#find">Find us</a></div>
+  <div class="pills"><span class="pill">Espresso drinks</span><span class="pill">Cold brew</span><span class="pill">Lotus energy</span><span class="pill">Iced coffee</span></div>
+</header>
+<main>
+  <section>
+    <div class="kicker">What we do</div>
+    <h2>Your morning stop in Moses Lake</h2>
+    <p class="lead">Desert Coffee Co opened on Patton Blvd in April 2024 and quickly became a go-to stop for locals. Expect well-balanced drinks, quick service and some of the friendliest baristas in town.</p>
+    <div class="grid three"><div class="card"><div class="ico">&#9749;</div><h3>Espresso drinks</h3><p>Lattes, mochas and more, made so you can still taste the coffee.</p></div><div class="card"><div class="ico">&#129380;</div><h3>Iced &amp; cold brew</h3><p>Iced coffee and strong cold brew to get you up and running.</p></div><div class="card"><div class="ico">&#9889;</div><h3>Lotus energy</h3><p>Custom Lotus energy drinks for a non-coffee boost.</p></div></div>
+  </section>
+  <section><div class="kicker">On the menu</div><h2>Drinks people come back for</h2>
+<div class="menu"><span class="note">Sample menu, to be replaced with yours</span><ul><li><b>Iced Caramel Mocha</b><i>Customer favorite</i></li><li><b>Cold Brew</b><i>Strong &amp; smooth</i></li><li><b>Lotus Energy Drink</b><i>Pick your flavors</i></li><li><b>Iced Coffee</b><i>Not too sweet</i></li><li><b>Latte</b><i>Hot or iced</i></li><li><b>Seasonal Special</b><i>Ask what&#x27;s new</i></li></ul></div></section>
+  <section>
+    <div class="kicker">What people say</div>
+    <h2>Locals love it here</h2>
+    <div class="grid three"><blockquote><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>&ldquo;I stopped by and had a great coffee and the baristas were very impressive great customer service.&rdquo;<cite>Lisa, December 2025</cite></blockquote><blockquote><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>&ldquo;My go to stop for my morning lotus! The owners and employees are always so friendly.&rdquo;<cite>Coriann, February 2025</cite></blockquote><blockquote><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>&ldquo;These lovely ladies hit it out of the ballpark this morning! Not too sweet, just sweet enough!&rdquo;<cite>Stephanie, April 2024</cite></blockquote></div>
+  </section>
+  <section id="find">
+    <div class="kicker">Find us</div>
+    <h2>Swing by</h2>
+    <div class="grid two">
+      <div class="card"><h3>Hours</h3><table><tr><td>Monday – Friday</td><td>5am – 5pm</td></tr><tr><td>Saturday – Sunday</td><td>7am – 5pm</td></tr></table></div>
+      <div class="card"><div class="map"><span class="pin">&#9679; Desert Coffee Co</span></div>
+        <h3>5219 Patton Blvd NE, Moses Lake, WA</h3><p>Find us on Patton Blvd NE in Moses Lake. Follow us on Facebook for specials.</p></div>
+    </div>
+  </section>
+  <div class="cta"><h2>See you this week!</h2><p>Questions or a big order? Send us an email.</p><a class="btn call" href="mailto:desertcoffeeco24@gmail.com">&#9993; desertcoffeeco24@gmail.com</a></div>
+</main>
+<footer>
+  <div>Desert Coffee Co · 5219 Patton Blvd NE, Moses Lake, WA · desertcoffeeco24@gmail.com</div>
+  <div class="credit">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div>
+</footer>
+<div class="sticky"><a href="https://www.facebook.com/desert.coffee.co.24/">&#9749; Find Desert Coffee Co on Facebook</a></div>
+</body>
+</html>
