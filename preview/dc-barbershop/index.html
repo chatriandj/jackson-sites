@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DC Barbershop · Yakima, WA</title>
+<style>
+:root{--dark:#141414;--accent:#d62828;--accent2:#ff6b6b;--bg:#f5f5f4;--card:#ffffff;--ink:#151515;--muted:#5c5c5c;--line:#e3e3e1;--onacc:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.hero{background:repeating-linear-gradient(135deg,#141414 0 22px,#1b1b1b 22px 44px);color:#fff;padding:26px 22px 60px;text-align:center;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1040px;margin:0 auto 38px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.9;gap:10px}
+.badge{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 12px;white-space:nowrap}
+h1{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(40px,10.5vw,84px);line-height:1.02;letter-spacing:-.01em;font-weight:800}
+h1 small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:clamp(13px,3.4vw,16px);letter-spacing:.3em;text-transform:uppercase;color:var(--accent2);margin-bottom:14px;font-weight:700}
+.tag{max-width:580px;margin:18px auto 28px;font-size:clamp(17px,4.4vw,21px);opacity:.92}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:14px;font-weight:800;font-size:18px;text-decoration:none;min-width:230px}
+.btn.call{background:var(--accent);color:var(--onacc);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:26px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:14px}
+main{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:54px 0 8px}
+h2{font-family:Impact,"Arial Black",sans-serif;font-size:clamp(28px,7vw,40px);line-height:1.1;color:var(--dark);margin-bottom:10px}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:6px;filter:brightness(.85)}
+.lead{color:var(--muted);font-size:17px;max-width:660px}
+.grid{display:grid;gap:16px;margin-top:24px}
+@media(min-width:760px){.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:20px;color:var(--dark);margin-bottom:6px}
+.card p{color:var(--muted);font-size:16px}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--dark);color:var(--accent2);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:12px}
+.menu{background:var(--dark);color:#fff;border-radius:22px;padding:28px 24px;margin-top:24px}
+.menu .note{display:inline-block;background:var(--accent);color:var(--onacc);font-weight:800;font-size:13px;border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.menu ul{list-style:none;display:grid}
+@media(min-width:760px){.menu ul{grid-template-columns:1fr 1fr;column-gap:40px}}
+.menu li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.menu li b{font-size:17px}.menu li i{opacity:.75;font-size:14px;font-style:normal;text-align:right}
+blockquote{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:16px;padding:20px 22px;font-size:18px;color:var(--ink)}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:var(--muted);font-weight:600}
+.stars{color:var(--accent);letter-spacing:2px;font-size:15px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:17px;margin-top:6px}
+td{padding:11px 2px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:700;color:var(--dark)}
+.map{height:150px;border-radius:14px;margin-bottom:16px;position:relative;background:linear-gradient(0deg,transparent 46%,var(--line) 46%,var(--line) 54%,transparent 54%),linear-gradient(90deg,transparent 30%,var(--line) 30%,var(--line) 34%,transparent 34%,transparent 68%,var(--line) 68%,var(--line) 72%,transparent 72%),var(--bg)}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);background:var(--accent);color:var(--onacc);font-weight:800;padding:6px 12px;border-radius:10px 10px 10px 2px;font-size:14px;box-shadow:0 4px 10px rgba(0,0,0,.18);white-space:nowrap}
+.cta{margin:56px 0 30px;background:var(--dark);color:#fff;border-radius:22px;padding:34px 24px;text-align:center}
+.cta h2{color:#fff}.cta p{opacity:.85;margin:6px 0 22px}
+footer{text-align:center;padding:24px 20px 34px;color:var(--muted);font-size:14px}
+footer .credit{font-size:12px;margin-top:12px;opacity:.8}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:5}
+.sticky a{display:block;text-align:center;background:var(--accent);color:var(--onacc);font-weight:800;padding:15px;border-radius:14px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:17px}
+@media(max-width:640px){.sticky{display:block}footer{padding-bottom:92px}.top .hide{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="top"><span>Yakima, WA</span><span class="badge">Est. 2014</span></div>
+  <h1><small>Yakima barbershop</small>DC Barbershop</h1>
+  <p class="tag">Fades, shaves, designs and more on W Nob Hill Blvd. Walk-ins welcome.</p>
+  <div class="btns"><a class="btn call" href="tel:+15098340393">&#9742; Call (509) 834-0393</a><a class="btn ghost" href="#find">Find us</a></div>
+  <div class="pills"><span class="pill">Fades</span><span class="pill">Shaves</span><span class="pill">Designs</span><span class="pill">Kids cuts</span><span class="pill">Walk-ins welcome</span></div>
+</header>
+<main>
+  <section>
+    <div class="kicker">What we do</div>
+    <h2>Fresh cuts and good conversation</h2>
+    <p class="lead">DC Barbershop has been cutting hair in Yakima since 2014. Come in for a fresh fade, a clean shave or a custom design. Walk-ins are welcome, or call to book your spot.</p>
+    <div class="grid three"><div class="card"><div class="ico">&#128136;</div><h3>Fades &amp; haircuts</h3><p>Skin fades, mid fades, classic cuts and everything in between, done with care.</p></div><div class="card"><div class="ico">&#129682;</div><h3>Shaves</h3><p>Clean shaves and beard work to finish off your look.</p></div><div class="card"><div class="ico">&#9986;</div><h3>Designs &amp; kids cuts</h3><p>Custom designs, plus patient barbers who are great with kids and first haircuts.</p></div></div>
+  </section>
+  
+  <section>
+    <div class="kicker">What people say</div>
+    <h2>Yakima&#x27;s go-to shop</h2>
+    <div class="grid three"><blockquote><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>&ldquo;Took my son in yesterday to get a mid fade and Leo did an awesome job!&rdquo;<cite>Jenn, October 2023</cite></blockquote><blockquote><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>&ldquo;Guys were all really chill definitely recommend to anybody looking to get a fresh cut and a great convo&rdquo;<cite>RayRay, December 2019</cite></blockquote><blockquote><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>&ldquo;Hands down best barbershop in town!! You will not be disappointed&rdquo;<cite>Abid</cite></blockquote></div>
+  </section>
+  <section id="find">
+    <div class="kicker">Find us</div>
+    <h2>Stop in for a cut</h2>
+    <div class="grid two">
+      <div class="card"><h3>Walk-ins welcome</h3><p>Walk in anytime we&#x27;re open, or call (509) 834-0393 to book your appointment.</p></div>
+      <div class="card"><div class="map"><span class="pin">&#9679; DC Barbershop</span></div>
+        <h3>407 W Nob Hill Blvd, Suite 100, Yakima, WA</h3><p>Find us on W Nob Hill Blvd in Yakima.</p></div>
+    </div>
+  </section>
+  <div class="cta"><h2>Time for a fresh cut?</h2><p>Call to book or just walk in.</p><a class="btn call" href="tel:+15098340393">&#9742; (509) 834-0393</a></div>
+</main>
+<footer>
+  <div>DC Barbershop · 407 W Nob Hill Blvd Suite 100, Yakima, WA · (509) 834-0393</div>
+  <div class="credit">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div>
+</footer>
+<div class="sticky"><a href="tel:+15098340393">&#9742; Call DC Barbershop</a></div>
+</body>
+</html>
