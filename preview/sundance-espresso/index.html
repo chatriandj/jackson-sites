@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sundance Espresso | Coffee in Selah, WA</title>
+<meta name="description" content="Sundance Espresso is a locally owned coffee shop in Selah, Washington featuring D&M Coffee, with a drive-through, seating and a gift shop.">
+<style>
+:root{
+  --sun:#f2994a; --gold:#f6c453; --ember:#c8553d; --bean:#3b2418; --cream:#fff8ee; --ink:#2a1a12; --muted:#7a5c4c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(59,36,24,.96);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px;text-decoration:none}
+.sunmark{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 50% 60%,var(--gold) 0 45%,var(--sun) 46% 100%);box-shadow:0 0 0 3px rgba(246,196,83,.25)}
+.top .call-sm{background:var(--gold);color:var(--bean);text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;font-size:14px}
+.hero{background:linear-gradient(160deg,var(--bean) 0%,#5a2f1e 45%,var(--ember) 80%,var(--sun) 100%);color:#fff;padding:64px 0 72px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(246,196,83,.55),rgba(246,196,83,0) 70%)}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.4px}
+.hero h1{font-size:44px;line-height:1.08;margin:18px 0 12px;font-weight:850;max-width:640px}
+.hero p.lead{font-size:18px;max-width:560px;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;padding:16px 24px;border-radius:14px;font-size:17px}
+.btn-call{background:var(--gold);color:var(--bean);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:620px;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:24px}
+.stat span{font-size:13px;opacity:.9}
+section{padding:60px 0}
+h2{font-size:30px;line-height:1.15;margin-bottom:10px;color:var(--bean)}
+.sub{color:var(--muted);margin-bottom:28px;max-width:620px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 6px 24px rgba(59,36,24,.08);border:1px solid #f1e2cf}
+.card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--sun));font-size:22px;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:6px;color:var(--bean)}
+.card p{color:var(--muted);font-size:15px}
+.menu{background:#fff;border-top:1px solid #f1e2cf;border-bottom:1px solid #f1e2cf}
+.tag{display:inline-block;background:#fdeccd;color:#8a4b12;font-weight:700;font-size:12px;padding:5px 10px;border-radius:999px;margin-bottom:12px;letter-spacing:.3px}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.menu-col{background:var(--cream);border-radius:16px;padding:20px;border:1px dashed #e6c9a3}
+.menu-col h3{font-size:17px;color:var(--ember);margin-bottom:10px;text-transform:uppercase;letter-spacing:.8px}
+.menu-col li{list-style:none;padding:8px 0;border-bottom:1px solid #f0dcc4;font-weight:600}
+.menu-col li:last-child{border-bottom:0}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.review{background:#fff;border-radius:18px;padding:22px;border:1px solid #f1e2cf;box-shadow:0 6px 24px rgba(59,36,24,.06);display:flex;flex-direction:column;justify-content:space-between}
+.stars{color:var(--sun);letter-spacing:2px;font-size:18px;margin-bottom:8px}
+.review p{font-size:16px}
+.review .who{margin-top:14px;font-weight:700;color:var(--muted);font-size:14px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+.map{border-radius:20px;min-height:260px;background:
+  linear-gradient(90deg,rgba(255,255,255,.0) 48%,#f7e1c3 48% 52%,rgba(255,255,255,0) 52%),
+  linear-gradient(0deg,rgba(255,255,255,.0) 38%,#f7e1c3 38% 42%,rgba(255,255,255,0) 42%),
+  linear-gradient(0deg,rgba(255,255,255,.0) 72%,#f3d7b2 72% 74%,rgba(255,255,255,0) 74%),
+  #fbefdc;position:relative;border:1px solid #f1e2cf}
+.pin{position:absolute;left:50%;top:40%;transform:translate(-50%,-100%);background:var(--ember);color:#fff;font-weight:800;padding:10px 14px;border-radius:12px;box-shadow:0 8px 20px rgba(200,85,61,.35);white-space:nowrap}
+.pin:after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);border:8px solid transparent;border-top-color:var(--ember);border-bottom:0}
+.info{background:var(--bean);color:#fff;border-radius:20px;padding:26px}
+.info h3{color:var(--gold);font-size:20px;margin-bottom:12px}
+.info p{margin-bottom:12px;opacity:.95}
+.info .btn-call{margin-top:6px;width:100%}
+.cta{background:linear-gradient(135deg,var(--ember),var(--sun));color:#fff;text-align:center;border-radius:24px;padding:40px 22px;margin:0 0 60px}
+.cta h2{color:#fff}
+.cta p{opacity:.95;margin:6px 0 20px}
+footer{background:var(--bean);color:#e9d6c3;padding:28px 0 90px;font-size:14px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.credit{margin-top:16px;font-size:12px;opacity:.7}
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:none}
+.callbar a{display:flex;justify-content:center;align-items:center;gap:8px;background:var(--gold);color:var(--bean);font-weight:850;text-decoration:none;padding:16px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:17px}
+@media(max-width:820px){
+  .hero{padding:44px 0 54px}
+  .hero h1{font-size:34px}
+  .cards,.menu-grid,.reviews{grid-template-columns:1fr}
+  .visit{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stat b{font-size:20px}
+  .callbar{display:block}
+  .top .call-sm{display:none}
+  section{padding:46px 0}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><span class="sunmark" aria-hidden="true"></span>Sundance Espresso</a>
+    <a class="call-sm" href="tel:+15096976090">Call (509) 697-6090</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Locally owned · Selah, WA</span>
+    <h1>Your favorite cup in Selah, made just the way you like it.</h1>
+    <p class="lead">Sundance Espresso pours D&amp;M Coffee on South 1st Street, with a quick drive-through, cozy seating inside and out, and a gift shop to browse while you wait.</p>
+    <div class="btns">
+      <a class="btn btn-call" href="tel:+15096976090">&#9742; Call (509) 697-6090</a>
+      <a class="btn btn-ghost" href="#visit">Find us</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>4.7&#9733;</b><span>on Google</span></div>
+      <div class="stat"><b>292</b><span>Facebook reviews</span></div>
+      <div class="stat"><b>2.2K</b><span>local followers</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why Selah stops here</h2>
+    <p class="sub">Friendly baristas who remember your order, quality coffee, and a spot that feels like home.</p>
+    <div class="cards">
+      <div class="card"><div class="ic">&#9749;</div><h3>D&amp;M Coffee</h3><p>Espresso drinks, drip and cold brew made with D&amp;M Coffee, plus decaf and alternative milks.</p></div>
+      <div class="card"><div class="ic">&#128663;</div><h3>Drive-through</h3><p>In a hurry? Swing through the drive-through and keep your morning moving.</p></div>
+      <div class="card"><div class="ic">&#127873;</div><h3>Gift shop &amp; seating</h3><p>Grab a seat inside or out, and browse gifts and local finds while your drink is made.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu">
+  <div class="wrap">
+    <span class="tag">Sample menu, to be replaced with yours</span>
+    <h2>On the menu</h2>
+    <p class="sub">A preview of the kinds of drinks and bites guests come in for. Your real menu and prices go here.</p>
+    <div class="menu-grid">
+      <div class="menu-col"><h3>Espresso</h3><ul><li>White Chocolate Mocha</li><li>Caramel Macchiato</li><li>Latte &amp; Breve</li><li>Americano</li><li>Cold Brew</li></ul></div>
+      <div class="menu-col"><h3>Energy &amp; More</h3><ul><li>Flavored Red Bull or Lotus</li><li>Red Bull or Lotus Smoothie</li><li>Almond Roca Mocha</li><li>Milk Tea</li><li>Drip &amp; Decaf Coffee</li></ul></div>
+      <div class="menu-col"><h3>Bites</h3><ul><li>Breakfast Sandwich</li><li>Club Sandwich</li><li>Chicken Pesto Ciabatta</li><li>Muffins &amp; Pastries</li><li>Soup of the Day</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <p class="sub">Real reviews from Sundance regulars.</p>
+    <div class="reviews">
+      <div class="review"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Amazing friendly service, great drinks with a vast variety, alternative milk products, and excellent food! Sundance is THE BEST coffee shop in Selah.&rdquo;</p></div><div class="who">Melissa, Google review</div></div>
+      <div class="review"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Very personable and they know me by name. There drinks are also excellent and prices are fair.&rdquo;</p></div><div class="who">Ray, Google review</div></div>
+      <div class="review"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Love the friendly customer service there. It's the only place that has decaf coffee that I like.&rdquo;</p></div><div class="who">Darlene, Google review</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <h2>Find us</h2>
+    <p class="sub">On South 1st Street in Selah, right next to McDonald's.</p>
+    <div class="visit">
+      <div class="map" role="img" aria-label="Map showing Sundance Espresso in Selah"><div class="pin">&#9728; Sundance Espresso</div></div>
+      <div class="info">
+        <h3>Visit</h3>
+        <p><b>406 S 1st St, Suite 1</b><br>Selah, WA 98942</p>
+        <p><b>Hours:</b> Open early. Call or check our Facebook page for today's hours.</p>
+        <p><b>Phone:</b> (509) 697-6090</p>
+        <a class="btn btn-call" href="tel:+15096976090">&#9742; Tap to call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <h2>Come see us on South 1st</h2>
+    <p>Questions? Give us a call.</p>
+    <a class="btn btn-call" href="tel:+15096976090">&#9742; Call (509) 697-6090</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="row"><span>&copy; Sundance Espresso · Selah, Washington</span><span>406 S 1st St, Suite 1 · (509) 697-6090</span></div>
+    <div class="credit">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div>
+  </div>
+</footer>
+<div class="callbar"><a href="tel:+15096976090">&#9742; Call Sundance Espresso</a></div>
+</body>
+</html>
