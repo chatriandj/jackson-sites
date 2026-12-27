@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Monitor Hot Rod Cafe | Burgers, Fries &amp; Shakes in Monitor, WA</title>
+<style>
+  :root{--red:#d7261e;--red2:#a51410;--ink:#111214;--char:#1c1d21;--chrome:#c9ccd1;--cream:#fbf6ec;--yellow:#ffc629}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  .checker{height:18px;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/18px 18px}
+  header{background:radial-gradient(circle at 70% 20%,#2a2c31 0,#111214 70%);color:#fff;padding:22px 20px 56px;position:relative;overflow:hidden}
+  .top{display:flex;justify-content:space-between;align-items:center;max-width:1040px;margin:0 auto}
+  .badge{font-weight:800;letter-spacing:.12em;font-size:12px;text-transform:uppercase;color:var(--chrome)}
+  .topcall{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;font-size:14px}
+  .hero{max-width:1040px;margin:44px auto 0}
+  .est{display:inline-block;border:2px solid var(--yellow);color:var(--yellow);font-weight:800;font-size:12px;letter-spacing:.15em;padding:5px 12px;border-radius:4px;text-transform:uppercase}
+  h1{font-size:clamp(38px,9vw,72px);line-height:.98;margin:16px 0 14px;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+  h1 span{color:var(--red);display:block}
+  .lead{font-size:18px;color:#e6e7ea;max-width:560px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:12px;padding:16px 22px;font-size:17px}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 6px 0 var(--red2)}
+  .btn-ghost{border:2px solid var(--chrome);color:#fff}
+  .stripe{position:absolute;right:-60px;bottom:-30px;width:260px;height:260px;border-radius:50%;border:26px solid var(--red);opacity:.18}
+  section{padding:56px 20px}
+  .wrap{max-width:1040px;margin:0 auto}
+  h2{font-size:clamp(28px,6vw,40px);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:8px}
+  .kicker{color:var(--red);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+  .sub{color:#555;max-width:620px;margin-bottom:26px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:-28px;max-width:1040px;margin-left:auto;margin-right:auto;padding:0 20px;position:relative}
+  .stat{background:#fff;border-radius:14px;padding:16px 10px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+  .stat b{display:block;font-size:24px;font-weight:900;color:var(--red)}
+  .stat small{font-size:12px;color:#555;font-weight:600}
+  .grid{display:grid;gap:16px}
+  .menu{grid-template-columns:1fr}
+  .item{background:#fff;border-radius:14px;padding:18px 20px;border-left:6px solid var(--red);box-shadow:0 2px 10px rgba(0,0,0,.05)}
+  .item h3{font-size:19px;font-weight:800}
+  .item p{color:#555;font-size:15px}
+  .note{display:inline-block;background:var(--yellow);color:#111;font-weight:800;font-size:12px;padding:6px 10px;border-radius:6px;margin-bottom:18px;text-transform:uppercase;letter-spacing:.06em}
+  .dark{background:var(--char);color:#fff}
+  .dark .sub{color:#c9ccd1}
+  .reviews{grid-template-columns:1fr}
+  .review{background:#26282d;border-radius:16px;padding:22px;border:1px solid #34363c}
+  .stars{color:var(--yellow);letter-spacing:3px;font-size:18px}
+  .review p{font-size:17px;margin:8px 0 12px}
+  .review span{color:var(--chrome);font-weight:700;font-size:14px}
+  .events{background:#fff;border-radius:18px;padding:26px;box-shadow:0 8px 24px rgba(0,0,0,.06);display:grid;gap:14px}
+  .events h3{font-size:22px;font-weight:900;text-transform:uppercase}
+  .find{display:grid;gap:16px}
+  .card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+  .card h3{font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:6px}
+  .card p{font-size:18px;font-weight:700}
+  .card small{color:#666;display:block;margin-top:4px;font-size:14px;font-weight:500}
+  .final{background:var(--red);color:#fff;text-align:center}
+  .final h2{color:#fff}
+  .final .btn{background:#111;color:#fff;box-shadow:0 6px 0 #000;margin-top:14px}
+  footer{background:#0c0c0e;color:#9a9ca3;text-align:center;padding:28px 20px 90px;font-size:14px}
+  footer .made{margin-top:14px;font-size:12px;color:#6d6f76}
+  .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9}
+  .sticky a{display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:16px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+  @media(min-width:760px){
+    .menu{grid-template-columns:repeat(2,1fr)}
+    .reviews{grid-template-columns:repeat(3,1fr)}
+    .find{grid-template-columns:repeat(3,1fr)}
+    .events{grid-template-columns:1.2fr 1fr;align-items:center}
+    .sticky{display:none}
+    footer{padding-bottom:28px}
+    header{padding-bottom:84px}
+  }
+</style>
+</head>
+<body>
+<div class="checker"></div>
+<header>
+  <div class="top">
+    <div class="badge">Monitor, WA</div>
+    <a class="topcall" href="tel:+15094708345">Call (509) 470-8345</a>
+  </div>
+  <div class="hero">
+    <div class="est">Family owned &middot; Est. 2014</div>
+    <h1>The Monitor <span>Hot Rod Cafe</span></h1>
+    <p class="lead">Burgers made to order, crispy fries, onion rings and thick shakes, served in a cafe packed with hot rod and racing memorabilia. Look for the race car on the roof.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+15094708345">&#128222; Tap to call &amp; order</a>
+      <a class="btn btn-ghost" href="#find">Find us</a>
+    </div>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>2014</b><small>Serving the valley since</small></div>
+  <div class="stat"><b>94%</b><small>Recommend us on Facebook</small></div>
+  <div class="stat"><b>3.9K</b><small>Facebook followers</small></div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">The menu</div>
+    <h2>Fuel up</h2>
+    <p class="sub">Everything is cooked fresh when you order it, nothing sitting under a heat lamp.</p>
+    <div class="note">Sample menu, to be replaced with yours</div>
+    <div class="grid menu">
+      <div class="item"><h3>The Blown Hemi</h3><p>One of our most popular burgers.</p></div>
+      <div class="item"><h3>The Duramax</h3><p>Another one of our signature burgers.</p></div>
+      <div class="item"><h3>Classic Cheeseburger</h3><p>Fresh beef, fresh veggies, made your way.</p></div>
+      <div class="item"><h3>Fries &amp; Onion Rings</h3><p>Crispy fries, golden onion rings, and our fry sauce.</p></div>
+      <div class="item"><h3>Milkshakes</h3><p>Thick, old-school shakes with real mix-ins.</p></div>
+      <div class="item"><h3>Order to go</h3><p>Call ahead for pickup, or order delivery online.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="kicker">What locals say</div>
+    <h2>Real reviews</h2>
+    <p class="sub">Hundreds of reviews from the Wenatchee Valley and travelers passing through.</p>
+    <div class="grid reviews">
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Friendly service, wonderful &amp; unique 50's &amp; 60's decor and great food.&rdquo;</p><span>Linda, on Facebook</span></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Great food! Burgers, fries and shakes just like a burger stand should have!&rdquo;</p><span>Trent, on Facebook</span></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Excellent burgers, crispy fries and yummy onion rings! Great service!&rdquo;</p><span>Teri, on Facebook</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap events">
+    <div>
+      <div class="kicker">Car people welcome</div>
+      <h3>Cruise-ins at the Cafe</h3>
+      <p class="sub" style="margin:8px 0 0">Bring out your ride, check out everyone else's and swap a few stories. We host cruise-ins during car-show season. Follow us on Facebook for the next date.</p>
+    </div>
+    <a class="btn btn-red" href="https://www.facebook.com/MonitorHotRodCafe/">See updates on Facebook</a>
+  </div>
+</section>
+
+<section id="find" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Find us</div>
+    <h2>Monitor, Washington</h2>
+    <p class="sub">Just a short drive from Wenatchee and Cashmere.</p>
+    <div class="grid find">
+      <div class="card"><h3>&#128205; Address</h3><p>2960 Easy St</p><small>Monitor area, Wenatchee, WA 98801</small></div>
+      <div class="card"><h3>&#128222; Call</h3><p><a href="tel:+15094708345">(509) 470-8345</a></p><small>Call ahead for to-go orders</small></div>
+      <div class="card"><h3>&#128339; Hours</h3><p>Call or check Facebook</p><small>Holiday hours are posted on our Facebook page</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Hungry?</h2>
+    <p>Give us a call and we'll have it hot and fresh.</p>
+    <a class="btn" href="tel:+15094708345">Call (509) 470-8345</a>
+  </div>
+</section>
+
+<div class="checker"></div>
+<footer>
+  <div>&copy; The Monitor Hot Rod Cafe &middot; 2960 Easy St, Wenatchee, WA</div>
+  <div class="made">Sample website made by Jackson Chatriand &middot; chatriandj.github.io/jackson-sites</div>
+</footer>
+<div class="sticky"><a href="tel:+15094708345">&#128222; Call the Hot Rod Cafe</a></div>
+</body>
+</html>
