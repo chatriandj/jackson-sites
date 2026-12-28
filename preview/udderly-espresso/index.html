@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Udderly Espresso | Ellensburg, WA</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fffaf7;--ink:#1d1d1f;--pri:#1d1d1f;--acc:#f48fb1;--card:#ffffff;--soft:#f6efe9;--on:#ffffff}
+body{font-family:-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Trebuchet MS', 'Segoe UI', Roboto, sans-serif;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--pri);color:var(--on)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{font-family:'Trebuchet MS', 'Segoe UI', Roboto, sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:.3px}
+.navcta{background:var(--acc);color:#1d1d1f;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;font-size:.9rem}
+.hero{background:radial-gradient(circle at 15% 25%,#ffffff22 0 60px,transparent 61px),radial-gradient(circle at 80% 70%,#ffffff1a 0 90px,transparent 91px),radial-gradient(circle at 55% 15%,#ffffff14 0 40px,transparent 41px),#1d1d1f;color:var(--on);padding:56px 0 64px;position:relative;overflow:hidden}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:999px;font-size:.8rem;letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:clamp(2.3rem,7vw,4rem);margin-bottom:14px}
+.hero p.lead{font-size:1.12rem;max-width:560px;opacity:.95;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;padding:16px 24px;border-radius:14px;font-size:1.05rem;min-height:56px}
+.btn.main{background:var(--acc);color:#1d1d1f;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.btn.ghost{border:2px solid rgba(255,255,255,.7);color:var(--on)}
+.hero .deco{position:absolute;right:-40px;bottom:-30px;font-size:13rem;opacity:.12;line-height:1;pointer-events:none}
+section{padding:56px 0}
+.kicker{color:var(--pri);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.78rem;margin-bottom:8px}
+h2{font-size:clamp(1.7rem,4.5vw,2.4rem);margin-bottom:14px}
+.intro p{max-width:720px;font-size:1.05rem}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}
+.feat{background:var(--card);border-radius:18px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.fi{font-size:1.8rem;margin-bottom:8px}
+.feat h3{font-size:1.15rem;margin-bottom:6px}
+.menu{background:var(--soft)}
+.note{display:inline-block;background:var(--acc);color:#1d1d1f;font-weight:700;font-size:.82rem;padding:6px 12px;border-radius:8px;margin-bottom:18px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.mi{background:var(--card);border-radius:14px;padding:16px 18px;border-left:5px solid var(--pri)}
+.mi b{display:block;font-size:1.05rem}
+.mi span{font-size:.92rem;opacity:.8}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.rev{background:var(--card);border-radius:18px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.stars{color:#e5527f;letter-spacing:2px;margin-bottom:8px}
+.rev blockquote{font-size:1.02rem;margin-bottom:10px}
+.rev figcaption{font-weight:700;color:var(--pri);font-size:.9rem}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.box{background:var(--card);border-radius:18px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.box h3{margin-bottom:12px;font-size:1.25rem}
+table{width:100%;border-collapse:collapse}
+td{padding:7px 0;border-bottom:1px dashed rgba(0,0,0,.12)}
+td:last-child{text-align:right;font-weight:700}
+.locs{list-style:none}
+.locs li{padding:9px 0;border-bottom:1px dashed rgba(0,0,0,.12)}
+.locs li b{display:block}
+.locs li span{font-size:.92rem;opacity:.8}
+.small{font-size:.88rem;opacity:.75;margin-top:10px}
+.map{margin-top:14px;border-radius:14px;padding:18px;background:#9c2b2b;color:var(--on);display:flex;gap:12px;align-items:center}
+.map .pin{font-size:1.8rem}
+.cta{background:var(--pri);color:var(--on);text-align:center}
+.cta p{max-width:560px;margin:0 auto 22px;opacity:.95}
+.cta .btns{justify-content:center}
+footer{background:#111;color:#ddd;padding:26px 0 90px;font-size:.9rem;text-align:center}
+footer .credit{font-size:.75rem;opacity:.65;margin-top:12px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:10;display:flex}
+.sticky a{flex:1;text-align:center;background:var(--acc);color:#1d1d1f;font-weight:800;text-decoration:none;padding:16px;border-radius:14px;box-shadow:0 10px 26px rgba(0,0,0,.3);font-size:1.05rem}
+@media(min-width:800px){.sticky{display:none}footer{padding-bottom:26px}section{padding:72px 0}.hero{padding:90px 0 100px}}
+</style></head><body>
+<nav><div class="wrap"><div class="brand">Udderly Espresso</div><a class="navcta" href="tel:+15099254889">Call</a></div></nav>
+<header class="hero"><div class="wrap"><span class="tag">Ellensburg’s coffee since 1995</span><h1>Udderly Espresso</h1><p class="lead">Fast, friendly espresso made with Pioneer Coffee from Cle Elum. Three spots around Ellensburg: the drive-up stand, Udder Place on Hwy 97, and Raris &amp; Lyle’s downtown.</p>
+<div class="btns"><a class="btn main" href="tel:+15099254889">📞 Call (509) 925-4889</a><a class="btn ghost" href="#visit">Our 3 locations</a></div></div><div class="deco">🐄</div></header>
+<section class="intro"><div class="wrap"><div class="kicker">Local since 1995</div><h2>Pioneer Coffee, poured with care</h2><p>It started in 1995 as The Espresso Barn. Today Udderly Espresso is three Ellensburg coffee spots, each with the same quick, friendly baristas and drinks people keep coming back for, from white chocolate americanos to flavored Red Bull mixers.</p><div class="feats"><div class="feat"><div class="fi">☕</div><h3>Pioneer Coffee</h3><p>Espresso roasted just up the road in Cle Elum.</p></div><div class="feat"><div class="fi">🚗</div><h3>Quick drive-up</h3><p>In and out fast at the stand and Udder Place.</p></div><div class="feat"><div class="fi">🥯</div><h3>Breakfast to go</h3><p>Breakfast sandwiches, burritos and pastries.</p></div><div class="feat"><div class="fi">🏙️</div><h3>Downtown café</h3><p>Sit, study and sip at Raris &amp; Lyle’s on Main.</p></div></div></div></section>
+<section class="menu" id="menu"><div class="wrap"><div class="kicker">On the menu</div><h2>Crowd favorites</h2><div class="note">Sample menu, to be replaced with yours</div><div class="mgrid"><div class="mi"><div><b>White Chocolate Americano</b><span>With cream and caramel drizzle</span></div></div><div class="mi"><div><b>Flavored Red Bulls</b><span>Mix-ins like peach lavender</span></div></div><div class="mi"><div><b>Peach Green Tea</b><span>A lighter-caffeine pick</span></div></div><div class="mi"><div><b>Granitas</b><span>Blended and icy</span></div></div><div class="mi"><div><b>Seasonal specials</b><span>Like the Rudolph (cranberry + cherry)</span></div></div><div class="mi"><div><b>Breakfast burritos</b><span>Keto option available</span></div></div><div class="mi"><div><b>Breakfast sandwiches</b><span>Made in house</span></div></div><div class="mi"><div><b>Pastries</b><span>Fresh in the case daily</span></div></div></div></div></section>
+<section id="reviews"><div class="wrap"><div class="kicker">Reviews</div><h2>Regulars say it best</h2><div class="revs"><figure class="rev"><div class="stars">★★★★★</div><blockquote>“Ordered a 20oz white chocolate americano with cream and caramel drizzle. Easy one of the best coffees I&#x27;ve ever had!!”</blockquote><figcaption>— Nicole, Yelp</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote>“My go-to coffee spot in Ellensburg. The coffee is made quick and is exactly what you expect, and the baristas are always very kind and easy going”</blockquote><figcaption>— Duncan, Yelp</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote>“They work quickly and each barista I&#x27;ve spoken to is pretty nice. The drinks are delicious.”</blockquote><figcaption>— Kristina, Yelp</figcaption></figure></div><p class="small">Serving Ellensburg for 30 years</p></div></section>
+<section class="menu" id="visit"><div class="wrap"><div class="kicker">Visit</div><h2>Find us</h2><div class="info">
+<div class="box"><h3>Hours</h3><table><tr><td>Stand (Mountain View)</td><td>7am – 6pm daily</td></tr><tr><td>Udder Place &amp; Downtown</td><td>Call for hours</td></tr></table><p class="small">Hours vary by location and season. Call ahead or check Facebook.</p></div>
+<div class="box"><h3>3 locations</h3><ul class="locs"><li><b>Udderly Espresso Stand</b><span>608 E Mountain View Ave · (509) 925-4889</span></li><li><b>Udder Place</b><span>1503 US-97, Ellensburg</span></li><li><b>Raris &amp; Lyle’s Downtown</b><span>423 N Main St, Ellensburg</span></li></ul><div class="map"><div class="pin">📍</div><div><b>Find us in Ellensburg, WA</b><br>Three stops around town, from Hwy 97 to Main Street</div></div></div>
+</div></div></section>
+<section class="cta"><div class="wrap"><h2>Need your coffee fix?</h2><p>Call ahead, or just pull up. We’ll have it ready fast.</p><div class="btns"><a class="btn main" href="tel:+15099254889">📞 Call (509) 925-4889</a></div></div></section>
+<footer><div class="wrap"><b>Udderly Espresso</b> · Ellensburg, WA · (509) 925-4889<div class="credit">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div></div></footer>
+<div class="sticky"><a href="tel:+15099254889">📞 Tap to call Udderly Espresso</a></div>
+</body></html>
