@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bella Vita Salon · Wenatchee, WA</title>
+<style>
+:root{--bg:#fbf7f4;--ink:#2a2224;--brand:#5b2e3c;--accent:#b9826b;--soft:#f3e4dc;--muted:#6f6266}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid rgba(0,0,0,.07)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.2rem;color:var(--brand);text-decoration:none}
+.callsm{background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;font-size:.9rem}
+.hero{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;padding:56px 0 64px}
+.hero .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;opacity:.9}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.08;margin:10px 0 14px}
+.hero p.lead{font-size:1.12rem;max-width:620px;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:var(--brand);font-weight:800;text-decoration:none;padding:16px 26px;border-radius:14px;font-size:1.08rem;box-shadow:0 8px 24px rgba(0,0,0,.18);min-width:220px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.8);box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-34px}
+.stats div{background:#fff;border-radius:16px;padding:16px 12px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.stats b{display:block;font-size:1.35rem;color:var(--brand)}
+.stats span{font-size:.82rem;color:var(--muted)}
+section{padding:44px 0 6px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.75rem;margin-bottom:16px;color:var(--brand)}
+.about p{font-size:1.05rem;max-width:760px;margin-bottom:10px}
+ul.svc{list-style:none;display:grid;grid-template-columns:1fr;gap:12px}
+ul.svc li{display:flex;gap:14px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.ic{flex:0 0 44px;height:44px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:1.35rem}
+ul.svc p{color:var(--muted);font-size:.95rem}
+.revs{display:grid;grid-template-columns:1fr;gap:14px}
+.rev{background:#fff;border-radius:16px;padding:20px;border-left:5px solid var(--accent);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.stars{color:#f2b01e;letter-spacing:2px}
+.rev blockquote{margin:8px 0;font-size:1.02rem}
+.rev figcaption{color:var(--muted);font-weight:600;font-size:.92rem}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 4px 14px rgba(0,0,0,.05);margin-top:44px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 0;border-bottom:1px solid rgba(0,0,0,.07)} td:last-child{text-align:right;font-weight:600}
+.note{display:inline-block;background:var(--soft);color:var(--brand);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+ul.menu{list-style:none;display:grid;grid-template-columns:1fr;gap:10px}
+ul.menu li{background:#fff;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+ul.menu span{color:var(--muted);font-size:.93rem}
+.find{background:var(--soft);border-radius:20px;padding:24px;display:flex;gap:16px;align-items:center;margin-top:44px}
+.pin{flex:0 0 54px;height:54px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem}
+.find b{display:block;font-size:1.1rem} .find span{color:var(--muted)}
+.cta{margin:44px 0 0;background:var(--brand);color:#fff;border-radius:22px;padding:34px 24px;text-align:center}
+.cta h2{color:#fff} .cta p{opacity:.92;margin-bottom:18px}
+footer{text-align:center;padding:34px 20px 90px;color:var(--muted);font-size:.9rem}
+footer .made{font-size:.75rem;margin-top:14px;opacity:.75}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex}
+.sticky a{flex:1;text-align:center;background:var(--brand);color:#fff;font-weight:800;text-decoration:none;padding:15px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:1.05rem}
+@media(min-width:760px){ul.svc{grid-template-columns:1fr 1fr}.revs{grid-template-columns:repeat(3,1fr)}ul.menu{grid-template-columns:1fr 1fr}.sticky{display:none}footer{padding-bottom:34px}.hero{padding:84px 0 96px}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="#">Bella Vita Salon</a><a class="callsm" href="tel:+15098883933">Call (509) 888-3933</a></div></header>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Downtown Wenatchee · Since 2012</div>
+<h1>Cuts and color you&#x27;ll get compliments on.</h1>
+<p class="lead">A friendly, full-service hair salon on South Mission Street, serving the Wenatchee Valley since 2012. Call to book your next appointment.</p>
+<div class="btns"><a class="btn" href="tel:+15098883933">📞 Tap to call (509) 888-3933</a></div>
+</div></div>
+<main class="wrap">
+<div class="stats"><div><b>4.8★</b><span>on Yelp</span></div><div><b>Since 2012</b><span>in Wenatchee</span></div><div><b>92%</b><span>recommend on Facebook</span></div></div>
+<section class="about"><h2>Welcome to Bella Vita</h2><p>Bella Vita Salon opened at the beginning of 2012 and has been bringing big-city style to our community ever since.</p><p>Our stylists take time to listen to what you want, whether it&#x27;s a fresh cut, a new color or a full set of foils.</p></section>
+<section><h2>Services</h2><ul class="svc"><li><span class="ic">✂️</span><div><b>Haircuts</b><p>Cuts for every length and style, done the way you asked for.</p></div></li><li><span class="ic">🎨</span><div><b>Color</b><p>Color services from experienced stylists.</p></div></li><li><span class="ic">✨</span><div><b>Highlights &amp; foils</b><p>Foils for natural-looking dimension.</p></div></li><li><span class="ic">💬</span><div><b>Consultations</b><p>Not sure what you want? Talk it through with your stylist first.</p></div></li></ul></section>
+
+
+<section><h2>What people say</h2><div class="revs"><figure class="rev"><div class="stars">★★★★★</div><blockquote>“Everytime I come in Andrea always makes me feel so welcome - always professional - love coming here to be spoiled and my hair always turns out amazing!”</blockquote><figcaption>— Jacqueline, Yelp</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote>“I have been seeing Shayna for years and always get tons of compliments on my cut and color.”</blockquote><figcaption>— Yelp review</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote>“What a WONDERFUL experience to get welcomed in this quaint salon by the friendly stylists.”</blockquote><figcaption>— Yelp review</figcaption></figure></div></section>
+<section class="card" id="hours"><h2>Hours</h2><table><tr><td>Monday – Saturday</td><td>9:00 am – 7:00 pm</td></tr></table></section>
+<div class="find"><div class="pin">📍</div><div><b>Find us</b><span>314 S Mission St, downtown Wenatchee, WA 98801</span></div></div>
+<div class="cta"><h2>Ready for your next appointment?</h2><p>Give us a call and we&#x27;ll find a time that works for you.</p><a class="btn" href="tel:+15098883933">📞 (509) 888-3933</a></div>
+</main>
+<footer><div><b>Bella Vita Salon</b> · Wenatchee, WA · <a href="tel:+15098883933">(509) 888-3933</a></div>
+<div class="made">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div></footer>
+<div class="sticky"><a href="tel:+15098883933">📞 Call (509) 888-3933</a></div>
+</body></html>
