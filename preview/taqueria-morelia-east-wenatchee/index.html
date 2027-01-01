@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Taqueria Morelia · East Wenatchee, WA</title>
+<meta name="description" content="Handmade tortillas, a big lineup of tacos and drowned burritos, right on Grant Road in East Wenatchee.">
+<style>
+:root{--bg:#fffbea;--ink:#1d1a14;--muted:#6d6452;--brand:#c62828;--brand2:#1d1a14;--accent:#ffcc1a;--card:#ffffff;--line:#f1e6bf;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--brand2);color:#fff;}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{font-family:'Arial Black','Trebuchet MS',system-ui,sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.callsm{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#1d1a14;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+.hero{background:linear-gradient(135deg,#1d1a14 0%,#6e1616 55%,#c62828 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -40px -10%;height:80px;background:var(--bg);border-radius:50% 50% 0 0}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-family:'Arial Black','Trebuchet MS',system-ui,sans-serif;font-size:clamp(2.2rem,8vw,3.8rem);line-height:1.05;margin-bottom:14px;font-weight:800}
+.hero p.lead{font-size:1.12rem;max-width:560px;opacity:.95;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:14px;padding:16px 22px;font-size:1.08rem}
+.btn.call{background:var(--accent);color:#1d1a14;box-shadow:0 8px 24px rgba(0,0,0,.25);flex:1 1 240px;max-width:360px}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff;flex:0 1 auto}
+.hls{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-8px 0 8px;position:relative;z-index:3}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
+.hl b{display:block;font-family:'Arial Black','Trebuchet MS',system-ui,sans-serif;font-size:1.15rem;color:var(--brand)}
+.hl span{font-size:.82rem;color:var(--muted)}
+main section{margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 20px}
+h2{font-family:'Arial Black','Trebuchet MS',system-ui,sans-serif;font-size:1.55rem;margin-bottom:12px;color:var(--brand2)}
+.about p{margin-bottom:10px}
+ul.items{list-style:none;display:grid;gap:12px}
+ul.items li{display:flex;gap:12px;align-items:flex-start;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+ul.items li:last-child{border-bottom:0;padding-bottom:0}
+.dot{flex:0 0 10px;height:10px;margin-top:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #e2f0c9}
+ul.items small{color:var(--muted)}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:#fff0a8;color:var(--brand2);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.note{font-size:.85rem;color:var(--muted);margin-top:12px}
+.revs{display:grid;gap:14px}
+.rev{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:18px}
+.stars{color:#e0a800;letter-spacing:2px;margin-bottom:6px}
+.rev blockquote{font-size:1.02rem;margin-bottom:8px}
+.rev figcaption{font-weight:700;color:var(--muted);font-size:.9rem}
+table.hrs{width:100%;border-collapse:collapse}
+table.hrs td{padding:9px 0;border-bottom:1px solid var(--line)}
+table.hrs td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:10px}
+.find{display:flex;gap:14px;align-items:flex-start}
+.pin{flex:0 0 46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center}
+.map{margin-top:14px;height:150px;border-radius:14px;border:1px solid var(--line);background:
+ linear-gradient(90deg,transparent 48%,#efe2b3 48%,#efe2b3 52%,transparent 52%),
+ linear-gradient(0deg,transparent 45%,#efe2b3 45%,#efe2b3 50%,transparent 50%),
+ linear-gradient(35deg,transparent 60%,#cfe6b0 60%,#cfe6b0 63%,transparent 63%),
+ #fbf3d6;position:relative}
+.map:after{content:"";position:absolute;left:50%;top:47%;width:22px;height:22px;margin:-22px 0 0 -11px;background:var(--accent);border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.cta{background:linear-gradient(135deg,#1d1a14 0%,#6e1616 55%,#c62828 100%);color:#fff;border-radius:20px;padding:30px 22px;text-align:center}
+.cta h2{color:#fff}
+.cta p{opacity:.92;margin-bottom:18px}
+footer{text-align:center;padding:30px 20px 90px;color:var(--muted);font-size:.9rem}
+footer .made{margin-top:14px;font-size:.75rem;opacity:.75}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex}
+.sticky a{flex:1;text-align:center;background:var(--accent);color:#1d1a14;font-weight:800;text-decoration:none;padding:15px;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;gap:8px}
+@media(min-width:760px){
+ .sticky{display:none} footer{padding-bottom:30px}
+ .grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}
+ .grid2 section{margin:0}
+ .revs{grid-template-columns:repeat(3,1fr)}
+ .hero{padding:80px 0 90px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="logo">Taqueria Morelia</div><a class="callsm" href="tel:+15096307079"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span>Call</span></a></div></header>
+<div class="hero"><div class="wrap">
+<span class="kicker">East Wenatchee · Grant Road</span>
+<h1>Taqueria Morelia</h1>
+<p class="lead">Handmade tortillas, a big lineup of tacos and drowned burritos, right on Grant Road in East Wenatchee.</p>
+<div class="btns"><a class="btn call" href="tel:+15096307079"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (509) 630-7079</a><a class="btn ghost" href="#find">Find us</a></div>
+</div></div>
+<main class="wrap">
+<div class="hls"><div class="hl"><b>Handmade</b><span>Tortillas</span></div><div class="hl"><b>4.6★</b><span>160+ Uber Eats ratings</span></div><div class="hl"><b>Pickup</b><span>Walk up or order online</span></div></div>
+<div class="grid2">
+<section class="card about"><h2>Real-deal tacos on Grant Road</h2><p>Taqueria Morelia is a walk-up taqueria on Grant Road, by the car wash in front of the bowling alley. Visit Wenatchee called it by far the best selection of tacos in the area.</p><p>Order at the counter, grab a drink, and they&#x27;ll call your name from the kitchen window. Tacos come with onions, cilantro, radish and lime, with homemade salsa on the side.</p></section>
+<section class="card"><h2>Menu</h2><span class="badge">Sample menu, to be replaced with yours</span><ul class="items"><li><span class="dot"></span><div><b>Taco plate</b><br><small>Four tacos: asada, adobada, lengua, barbacoa, birria, chorizo and more</small></div></li><li><span class="dot"></span><div><b>Torta Morelia</b><br><small>Lettuce, tomato, avocado and onion</small></div></li><li><span class="dot"></span><div><b>Burrito Morelia</b><br><small>Drowned in salsa and topped with cheese</small></div></li><li><span class="dot"></span><div><b>Quesa birria</b><br><small>With consomé</small></div></li><li><span class="dot"></span><div><b>Sopes &amp; tostadas</b></div></li></ul><p class="note">Sample menu, to be replaced with yours.</p></section>
+</div>
+<section><h2>What people are saying</h2><div class="revs"><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“It is one of the more delicious spots in Wenatchee. Diamond in the rough!”</blockquote><figcaption>— Jonathon</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Great tacos, the homemade tortillas were super good too. I really enjoyed the lengua and barbacoa.”</blockquote><figcaption>— Hunter</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“They&#x27;re handmade tortillas and adobada are always great!!”</blockquote><figcaption>— Logan</figcaption></figure></div></section>
+<div class="grid2">
+<section class="card" id="hours"><h2>Hours</h2><table class="hrs"><tr><td>Kitchen</td><td>10:00 AM – 9:10 PM</td></tr></table><p class="note">Hours from current online ordering listings. Call to confirm.</p></section>
+<section class="card" id="find"><h2>Find us</h2><div class="find"><div class="pin"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div><b>710 Grant Rd, East Wenatchee, WA 98802</b><br><span style="color:var(--muted)">By the car wash in front of the bowling alley</span></div></div><div class="map" role="img" aria-label="Map of East Wenatchee"></div></section>
+</div>
+<section class="cta"><h2>Craving tacos?</h2><p>Give us a call or stop by the window on Grant Road.</p><a class="btn call" style="margin:0 auto" href="tel:+15096307079"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> (509) 630-7079</a></section>
+</main>
+<footer><b>Taqueria Morelia</b><br>710 Grant Rd, East Wenatchee, WA 98802 · <a href="tel:+15096307079">(509) 630-7079</a><div class="made">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div></footer>
+<div class="sticky"><a href="tel:+15096307079"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Tap to call (509) 630-7079</a></div>
+</body>
+</html>
