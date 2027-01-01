@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Hair Loft by AC Blanco · Wenatchee, WA</title>
+<meta name="description" content="Custom color, cuts, styling and facial waxing, in a beautifully restored historic home on Orondo Avenue.">
+<style>
+:root{--bg:#faf6ef;--ink:#2f241d;--muted:#7d6c60;--brand:#a9582f;--brand2:#3e2c23;--accent:#b8653a;--card:#fffdf9;--line:#ece2d4;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--brand2);color:#fff;}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:1.1rem;letter-spacing:.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.callsm{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#ffffff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+.hero{background:linear-gradient(135deg,#3e2c23 0%,#6b4a38 60%,#a9704f 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -10% -40px -10%;height:80px;background:var(--bg);border-radius:50% 50% 0 0}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.2rem,8vw,3.8rem);line-height:1.05;margin-bottom:14px;font-weight:800}
+.hero p.lead{font-size:1.12rem;max-width:560px;opacity:.95;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:14px;padding:16px 22px;font-size:1.08rem}
+.btn.call{background:var(--accent);color:#ffffff;box-shadow:0 8px 24px rgba(0,0,0,.25);flex:1 1 240px;max-width:360px}
+.btn.ghost{border:2px solid rgba(255,255,255,.6);color:#fff;flex:0 1 auto}
+.hls{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-8px 0 8px;position:relative;z-index:3}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
+.hl b{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.15rem;color:var(--brand)}
+.hl span{font-size:.82rem;color:var(--muted)}
+main section{margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 20px}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:1.55rem;margin-bottom:12px;color:var(--brand2)}
+.about p{margin-bottom:10px}
+ul.items{list-style:none;display:grid;gap:12px}
+ul.items li{display:flex;gap:12px;align-items:flex-start;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+ul.items li:last-child{border-bottom:0;padding-bottom:0}
+.dot{flex:0 0 10px;height:10px;margin-top:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #f3e1d4}
+ul.items small{color:var(--muted)}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:#f3e1d4;color:var(--brand2);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.note{font-size:.85rem;color:var(--muted);margin-top:12px}
+.revs{display:grid;gap:14px}
+.rev{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:18px}
+.stars{color:#b8653a;letter-spacing:2px;margin-bottom:6px}
+.rev blockquote{font-size:1.02rem;margin-bottom:8px}
+.rev figcaption{font-weight:700;color:var(--muted);font-size:.9rem}
+table.hrs{width:100%;border-collapse:collapse}
+table.hrs td{padding:9px 0;border-bottom:1px solid var(--line)}
+table.hrs td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:10px}
+.find{display:flex;gap:14px;align-items:flex-start}
+.pin{flex:0 0 46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center}
+.map{margin-top:14px;height:150px;border-radius:14px;border:1px solid var(--line);background:
+ linear-gradient(90deg,transparent 48%,#e7dccb 48%,#e7dccb 52%,transparent 52%),
+ linear-gradient(0deg,transparent 45%,#e7dccb 45%,#e7dccb 50%,transparent 50%),
+ linear-gradient(35deg,transparent 60%,#dfe6d3 60%,#dfe6d3 63%,transparent 63%),
+ #f4ede2;position:relative}
+.map:after{content:"";position:absolute;left:50%;top:47%;width:22px;height:22px;margin:-22px 0 0 -11px;background:var(--accent);border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.cta{background:linear-gradient(135deg,#3e2c23 0%,#6b4a38 60%,#a9704f 100%);color:#fff;border-radius:20px;padding:30px 22px;text-align:center}
+.cta h2{color:#fff}
+.cta p{opacity:.92;margin-bottom:18px}
+footer{text-align:center;padding:30px 20px 90px;color:var(--muted);font-size:.9rem}
+footer .made{margin-top:14px;font-size:.75rem;opacity:.75}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex}
+.sticky a{flex:1;text-align:center;background:var(--accent);color:#ffffff;font-weight:800;text-decoration:none;padding:15px;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;gap:8px}
+@media(min-width:760px){
+ .sticky{display:none} footer{padding-bottom:30px}
+ .grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}
+ .grid2 section{margin:0}
+ .revs{grid-template-columns:repeat(3,1fr)}
+ .hero{padding:80px 0 90px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="logo">The Hair Loft by AC Blanco</div><a class="callsm" href="tel:+15093935516"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span>Call</span></a></div></header>
+<div class="hero"><div class="wrap">
+<span class="kicker">Wenatchee · Est. 2024</span>
+<h1>The Hair Loft by AC Blanco</h1>
+<p class="lead">Custom color, cuts, styling and facial waxing, in a beautifully restored historic home on Orondo Avenue.</p>
+<div class="btns"><a class="btn call" href="tel:+15093935516"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (509) 393-5516</a><a class="btn ghost" href="#find">Find us</a></div>
+</div></div>
+<main class="wrap">
+<div class="hls"><div class="hl"><b>98%</b><span>Recommend on Facebook</span></div><div class="hl"><b>223</b><span>Facebook reviews</span></div><div class="hl"><b>Historic</b><span>Restored home</span></div></div>
+<div class="grid2">
+<section class="card about"><h2>A warm, welcoming salon</h2><p>The Hair Loft by AC Blanco is a salon in the heart of Wenatchee, set in a beautifully restored historic home with a warm and welcoming atmosphere.</p><p>Every service is tailored just for you, with one goal: elevating confidence, one appointment at a time.</p></section>
+<section class="card"><h2>Services</h2><ul class="items"><li><span class="dot"></span><div><b>Custom color</b><br><small>Tailored to you</small></div></li><li><span class="dot"></span><div><b>Cuts</b></div></li><li><span class="dot"></span><div><b>Styling</b></div></li><li><span class="dot"></span><div><b>Facial waxing</b></div></li></ul><p class="note">Book online through Vagaro or give the salon a call.</p></section>
+</div>
+<section><h2>What people are saying</h2><div class="revs"><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Friendly stylists who do great work!”</blockquote><figcaption>— Asha</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Had a really great experience going to The Hair Loft for the first time after having some poor experiences at other salons in town.”</blockquote><figcaption>— Mary</figcaption></figure><figure class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“I was sooooo happy with the end result. Anytime I come back through I will be stopping in for a trim!”</blockquote><figcaption>— Jenn</figcaption></figure></div></section>
+<div class="">
+
+<section class="card" id="find"><h2>Find us</h2><div class="find"><div class="pin"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div><b>537 Orondo Ave, Wenatchee, WA 98801</b><br><span style="color:var(--muted)">Wheelchair accessible: park in back and use the ramp to the back door</span></div></div><div class="map" role="img" aria-label="Map of Wenatchee"></div></section>
+</div>
+<section class="cta"><h2>Ready for fresh hair?</h2><p>Call to book your next appointment.</p><a class="btn call" style="margin:0 auto" href="tel:+15093935516"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> (509) 393-5516</a></section>
+</main>
+<footer><b>The Hair Loft by AC Blanco</b><br>537 Orondo Ave, Wenatchee, WA 98801 · <a href="tel:+15093935516">(509) 393-5516</a><div class="made">Sample website made by Jackson Chatriand · chatriandj.github.io/jackson-sites</div></footer>
+<div class="sticky"><a href="tel:+15093935516"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Tap to call (509) 393-5516</a></div>
+</body>
+</html>
